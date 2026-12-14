@@ -69,7 +69,7 @@ export const getAllMyTask = async (): Promise<Task[]> => {
     };
   });
 
-  // Sort newest created tasks first without requiring a composite Firestore index
+
   return tasks.sort((a, b) => b.createdAt.localeCompare(a.createdAt));
 };
 

@@ -4,7 +4,6 @@ import * as firebaseAuth from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 import { Platform } from "react-native";
 
-
 const firebaseConfig = {
   apiKey: "AIzaSyDWTqui1QmIWnjBWu-4dRnguasgGjBQb6k",
   authDomain: "study-eye-5dc50.firebaseapp.com",
@@ -12,7 +11,6 @@ const firebaseConfig = {
   storageBucket: "study-eye-5dc50.firebasestorage.app",
   messagingSenderId: "414191097220",
   appId: "1:414191097220:web:54e57310e5e9babc5e39d1",
-  measurementId: "G-8Z1VSNDKT8"
 };
 
 const app = getApps().length === 0 ? initializeApp(firebaseConfig) : getApp();
