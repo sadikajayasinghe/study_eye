@@ -15,6 +15,8 @@ StudyEye is a cross-platform student study task and deadline management mobile a
 - **Delete Task**: Remove tasks with confirmation dialog.
 - **Complete Task**: Toggle task completion directly from the task list or deadlines view.
 - **Upcoming Deadlines**: Color-coded list of pending tasks sorted by nearest due date.
+- **1-Day Deadline Notifications**: Automatically schedules a local device notification (`expo-notifications`) 1 day before each task's due date (and cancels it when completed or deleted).
+- **1-Day Email Reminder Service (`email-reminder/`)**: Optional Node.js + `node-cron` + `nodemailer` script that emails students 1 day before pending deadlines.
 - **Profile**: View student details, task statistics, update display name, and logout.
 
 ## Project Structure

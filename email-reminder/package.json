@@ -1,0 +1,16 @@
+{
+  "name": "study-eye-email-reminder",
+  "version": "1.0.0",
+  "description": "Node.js cron + Nodemailer service to email students 1 day before task deadlines",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "send-now": "node index.js --now"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "firebase-admin": "^13.2.0",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^6.10.0"
+  }
+}

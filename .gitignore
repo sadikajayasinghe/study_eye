@@ -41,3 +41,8 @@ example
 # generated native folders
 /ios
 /android
+
+# email-reminder backend secrets and dependencies
+email-reminder/node_modules/
+email-reminder/.env
+email-reminder/serviceAccountKey.json
